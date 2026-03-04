@@ -121,17 +121,6 @@ Contributions are welcome! To contribute:
 5. Push to the branch (`git push origin feature/YourFeatureName`)
 6. Open a Pull Request
 
-## 📝 License
-
-This project is open source and available under the **MIT License**. Feel free to use it for your projects!
-
-## 📧 Contact
-
-For questions or suggestions, feel free to reach out:
-
-- **GitHub:** [@DurgaSravanthiP](https://github.com/DurgaSravanthiP)
-- **Repository:** [react-weather-app](https://github.com/DurgaSravanthiP/react-weather-app)
-
 ## 🙏 Acknowledgments
 
 - [OpenWeatherMap](https://openweathermap.org/) for the weather API
